@@ -1,0 +1,38 @@
+{
+  "rpc_url": "http://127.0.0.1:8545",
+  "contract_addr": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "start_block": 0,
+  "chain_id": 1337,
+  "confirmation_blocks": 6,
+  "mysql": {
+    "host": "127.0.0.1",
+    "port": 3306,
+    "user": "root",
+    "password": "",
+    "database": "erc20_tracker",
+    "charset": "utf8mb4",
+    "max_open_conns": 100,
+    "max_idle_conns": 10,
+    "conn_max_lifetime": 3600,
+    "conn_max_idle_time": 600,
+    "timeout": 10,
+    "read_timeout": 30,
+    "write_timeout": 30
+  },
+  "redis": {
+    "host": "127.0.0.1",
+    "port": 6379,
+    "password": "",
+    "db": 0,
+    "bloom_filter_key": "bloom:attack:filter",
+    "bloom_filter_size": 1000000,
+    "bloom_filter_error_rate": 0.001
+  },
+  "schedule": {
+    "enable_points_calculation": true,
+    "points_calculation_cron": "0 * * * *",
+    "enable_print_status": true,
+    "print_status_cron": "0 * * * *"
+  }
+}
+
